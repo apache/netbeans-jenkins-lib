@@ -144,7 +144,7 @@ def mavenBuild(jdk, cmdline, mvnName, publishers) {
 		dir ('target/staging') {
 		   stash includes:'**', name: 'site'
 		}
-		stash includes:'.asf.yaml', name: 'asffile'
+		stash includes:'.asf.yaml,.htaccess', name: 'asffile'
 	}
 }
 
