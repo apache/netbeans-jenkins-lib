@@ -65,3 +65,5 @@ def netbeansSubprojectSiteJob(Map m, Closure c = {}) {
 
 netbeansSubprojectSiteJob(name:'parent',tagname:'netbeans-parent',xvfb:false) {
 }
+netbeansSubprojectSiteJob(name:'mavenutils-nbm-maven-plugin',tagname:'utilities-parent',xvfb:false) {
+}
